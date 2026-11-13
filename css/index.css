@@ -217,15 +217,15 @@ main .professional-skill span {
 }
 
 .project-skill {
-    height: 30px;
+    height: 60px;
     background-color: #353c4cb8;
-    background: #353c4cb8;
+    background: linear-gradient(0deg, black, #00000000);
     width: calc(100% - 0px);
     position: absolute;
     bottom: 0px;
     left: 0;
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: flex-end;
     padding-right: 5px;
     box-sizing: border-box;
@@ -241,6 +241,9 @@ main .professional-skill span {
     box-shadow: none;
 }
 
+.codex-skill {
+    background: url(../img/skill/codex.png);
+}
 .roku-skill {
     background: url(../img/skill/link_Roku.png);
 }
@@ -318,8 +321,8 @@ main .professional-skill span {
 }
 
 .skill {
-    height: 90%;
-    width: 25px;
+    height: 70px;
+    width: 50px;
     /* margin-right: 5px; */
     background-position: center;
     background-size: contain;
