@@ -241,11 +241,20 @@ main .professional-skill span {
     box-shadow: none;
 }
 
+.claude-skill {
+    background: url(../img/skill/claude.png);
+}
+
 .codex-skill {
     background: url(../img/skill/codex.png);
 }
+
+.brightScript-skill {
+    background: url(../img/skill/link_brightScript.png);
+}
+
 .roku-skill {
-    background: url(../img/skill/link_Roku.png);
+    background: url(../img/skill/link_roku.png);
 }
 
 .game-engine-skill {
